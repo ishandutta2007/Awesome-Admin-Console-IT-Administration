@@ -142,16 +142,11 @@ A curated list of the best open-source admin console & IT administration softwar
 
 ## SaaS / Hosted Platforms
 
-
-
-* [Microsoft Entra Admin Center](https://microsoft.com) - Unified cloud identity, access, conditional access policies, privileged identity management (PIM), and directory admin portal for Microsoft 365 and Azure.
-
-* [Google Workspace Admin Console](https://google.com) - Centralized cloud administration console for managing Google Workspace users, organizational units, security policies, mobile devices, and app permissions.
-
-* [Okta Admin Console](https://okta.com) - Enterprise Identity and Access Management admin portal for configuring SSO, adaptive MFA, Universal Directory, lifecycle provisioning, and API access policies.
-
-* [JumpCloud Admin Portal](https://jumpcloud.com) - Open directory cloud console unifying identity management, SSO, MFA, cross-OS device management (MDM), RADIUS, and LDAP.
-
-* [BetterCloud](https://bettercloud.com) - SaaS Operations (SaaSOps) management platform automating user onboarding, offboarding, permission governance, and shadow IT discovery across cloud apps.
-
-* [Dynatrace](https://dynatrace.com) - AI-powered enterprise observability and security platform providing unified administration for full-stack APM, infrastructure monitoring, and Davis AI alerting.
+| Platform | Description | Pricing | Free Tier Limits |
+| --- | --- | --- | --- |
+| [Microsoft Entra Admin Center](https://microsoft.com) | Unified cloud identity, access, conditional access policies, privileged identity management (PIM), and directory admin portal for Microsoft 365 and Azure. | Starts at $7/user/month (Entra ID P1, annual); P2 at $10/user/month | Free forever (Entra ID Free): up to 50,000 directory objects (300,000 with verified custom domain); External ID: 50,000 MAUs/month |
+| [Google Workspace Admin Console](https://google.com) | Centralized cloud administration console for managing Google Workspace users, organizational units, security policies, mobile devices, and app permissions. | Starts at $7/user/month (Business Starter, annual) or $8.40/user/month (monthly) | 14-day free trial (up to 10 users) |
+| [Okta Admin Console](https://okta.com) | Enterprise Identity and Access Management admin portal for configuring SSO, adaptive MFA, Universal Directory, lifecycle provisioning, and API access policies. | Starts at $6/user/month (Starter, annual; ~$1,500/year minimum) | 30-day free trial (10–100 users); transitions to restricted Free Plan for basic SSO |
+| [JumpCloud Admin Portal](https://jumpcloud.com) | Open directory cloud console unifying identity management, SSO, MFA, cross-OS device management (MDM), RADIUS, and LDAP. | Starts at $9/user/month (Device Management, annual) or $3/user/month (à la carte) | 30-day free trial (legacy pre-Feb 2024 free accounts capped at 10 users & 10 devices) |
+| [BetterCloud](https://bettercloud.com) | SaaS Operations (SaaSOps) management platform automating user onboarding, offboarding, permission governance, and shadow IT discovery across cloud apps. | Starts at ~$1–$8/user/month (modular enterprise pricing) | Free forever (Spend Optimization Basic): 1 financial integration, 1 usage extension, up to 10 contracts; 14-day free trial for File Governance |
+| [Dynatrace](https://dynatrace.com) | AI-powered enterprise observability and security platform providing unified administration for full-stack APM, infrastructure monitoring, and Davis AI alerting. | Starts at $0.01/hour per host (~$7/host/month) for Foundation & Discovery; $0.04/hour per host for Infrastructure Monitoring | 15-day free trial (full platform access with trial resource thresholds, no credit card required) |
